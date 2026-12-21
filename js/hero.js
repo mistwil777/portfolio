@@ -9,13 +9,8 @@ const world = new THREE.Group(); H.scene.add(world);
 const dust = particles(1800, { r0: 5, r1: 22, size: 40, gain: .6 }); H.scene.add(dust);
 
 // Carte du visage : canal rouge = lumière, alpha = détourage.
-// Portrait affiché : lunettes (?portrait=sourire ou ?portrait=chemise pour les autres versions). head = ellipse de la tête sur la carte (px).
-const PORTRAITS = {
-  chemise: { src: 'assets/portrait/visage-chemise.png', head: [153, 134, 74, 119] },
-  sourire: { src: 'assets/portrait/visage-sourire.png', head: [144, 111, 64, 98] },
-  lunettes: { src: 'assets/portrait/visage-lunettes.png', head: [128, 162, 102, 151] }
-};
-const PT = PORTRAITS[new URLSearchParams(location.search).get('portrait')] || PORTRAITS.lunettes;
+// Portrait : head = ellipse de la tête sur la carte (px).
+const PT = { src: 'assets/portrait/visage-lunettes.png', head: [128, 162, 102, 151] };
 const load = async (n = 3) => { const i = new Image(); i.src = PT.src + '?v=3' + (n < 3 ? '&r=' + n : ''); try { await i.decode(); return i; } catch (e) { if (!n) throw e; await new Promise(r => setTimeout(r, 400)); return load(n - 1); } };
 const img = await load();
 const cw = img.width, ch = img.height, cx = document.createElement('canvas').getContext('2d', { willReadFrequently: true });

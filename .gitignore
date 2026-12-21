@@ -7,3 +7,11 @@
 **/*.wav
 .DS_Store
 Thumbs.db
+
+# Le dépôt ne contient que le site déployé. Sources des vidéos, storyboards
+# et portraits non retenus restent sur le disque, hors de GitHub.
+*-video/
+storyboards/
+assets/portrait/*
+!assets/portrait/visage-lunettes.png
+js/real-scenes.js

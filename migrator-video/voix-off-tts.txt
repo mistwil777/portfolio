@@ -1,9 +1,0 @@
-Migrer une application entière, c'est des mois de travail, et un risque à chaque ligne.
-Migratore commence par en créer le jumeau numérique : chaque classe, ses dépendances, ses tests, sa complexité.
-Puis il parcourt l'application en marche et en relève le contrat fonctionnel : chaque page, chaque formulaire, chaque bouton. C'est la promesse à tenir.
-Un graphe Langue-Graphe orchestre ensuite dix agents, de l'analyse à la compilation.
-Partout où une règle suffit, ce sont des outils déterministes : analyse syntaxique, graphe de dépendances qui fixe l'ordre de migration, compilation, exécution des tests.
-L'IA n'intervient que pour écrire et corriger le code, guidée par une mémoire propre à chaque migration.
-Pas de tests ? Ils sont générés avant de migrer. Une erreur ? Le rapport réécrit la consigne, et l'agent recommence.
-À la fin, deux preuves : les tests d'origine et les tests migrés donnent le même résultat, et le contrat fonctionnel est respecté. Même comportement, ou rien ne passe.
-Java vers Python, Spring vers Django, C vers Python, Java onze vers vingt-et-un. Migratore.
