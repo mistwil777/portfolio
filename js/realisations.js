@@ -2,7 +2,7 @@
 // Le défilement fait avancer d'un projet à l'autre : son nom s'allume dans la liste, son schéma fixe
 // et son texte apparaissent en fondu.
 import { THREE, stage, run, still, particles, reloadOnResize } from './fx.js?v=18';
-import { PROJ, textHTML } from './real-data.js?v=22';
+import { PROJ, textHTML } from './real-data.js?v=24';
 import { fontsReady } from './sticker.js';
 
 await fontsReady();
