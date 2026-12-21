@@ -1,0 +1,11 @@
+Anna a fondé CNL Sorssiing : elle ouvre aux PME françaises les portes des usines vietnamiennes, et elle négocie en vietnamien.
+Seule, elle gère tout : clients, usines, devis, factures, transport. J'ai construit l'outil qui lui permet de tenir ce rythme.
+Côté clients, un site en trois langues : français, anglais, vietnamien.
+Et un assistant IA qui répond tout de suite, jour et nuit : services, délais, douane, accord de libre-échange. Il s'appuie sur la documentation d'Anna, et oriente vers une demande de devis.
+Chaque matin, son espace lui montre l'essentiel : actions urgentes, devis en cours, paiements attendus.
+Sa boîte mail est analysée par l'IA. La réponse est déjà rédigée : elle l'ajuste d'un mot, ou à la voix.
+Une demande arrive : elle l'associe aux bons fournisseurs, avec leurs fiches, leurs minimums de commande et ses notes de terrain.
+Le devis se compose en quelques clics ; la facture suit, et la relance part toute seule si le paiement tarde.
+Puis la marchandise quitte Haïphong pour Le Havre : transitaire, suivi, documents, tout est au même endroit.
+Et chaque appel à l'IA est compté, avec une alerte avant de dépasser le budget du mois.
+Moins d'administratif, plus de terrain. CNL Sorssiing.

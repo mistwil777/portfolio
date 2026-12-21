@@ -1,0 +1,9 @@
+/* Habillage texte Déclic : couleurs reprises de theme.js (garder les deux alignés) */
+#intro .titre{color:#f1eeff;text-shadow:0 0 30px #ff3d8b,0 0 80px #ff3d8b99}
+#intro .sous{color:#3df2ff;text-shadow:0 0 20px #3df2ff88}
+#outro-voile{background:linear-gradient(90deg,rgba(14,10,34,.9) 0%,rgba(14,10,34,.6) 55%,rgba(14,10,34,0) 100%)}
+#outro .titre{color:#f1eeff;text-shadow:0 0 30px #ff3d8b,0 0 80px #ff3d8b99}
+#outro .base{color:#f1eeff}
+#outro-bande{background:#ff3d8b}
+#outro .sig{color:#0e0a22}
+#outro .base{max-width:1050px}

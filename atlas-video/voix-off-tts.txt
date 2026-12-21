@@ -1,0 +1,9 @@
+Un besoin métier, c'est souvent un cahier des charges : des PDF, des pages web, des images. Atlasse commence par tout lire.
+Il découpe le besoin en blocs, sépare ce qui relève de l'IA de ce qui relève du code, et vérifie qu'aucun bloc ne fait doublon.
+Pour chaque bloc, il interroge sa mémoire. Un agent existe déjà ? Il le réutilise. Sinon, Atlasse le fabrique : code, prompts, tests et contrat inclus.
+Même rigueur pour les outils : réutiliser le catalogue, recommander une bibliothèque open source, ou générer l'outil, puis le ranger au catalogue.
+Vient le contrôle qualité. Un juge relit le code, évalue l'agent sur des cas réels et le note sur cinq. En dessous de quatre, Atlasse analyse la cause, régénère, et recommence.
+Les agents validés sont ensuite testés ensemble, sur le pipeline complet. Si la chaîne casse, Atlasse identifie l'agent fautif. Tout est tracé dans un tableau de bord.
+Chaque expérience validée enrichit une mémoire partagée, recherche sémantique et graphe de connaissances : à chaque projet, Atlasse s'améliore.
+Le résultat : des agents indépendants, isolés, installables seuls ou en équipe. Et une bibliothèque ouverte, où chacun peut piocher pour ses propres projets.
+ATLAS. Votre cahier des charges devient une équipe d'agents, prête pour la production.

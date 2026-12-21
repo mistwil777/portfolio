@@ -1,0 +1,11 @@
+/* mlOps : cartes de titre sur fond porcelaine (texte encre, bande vermillon) */
+:root{--encre:#0C1A3A;--cobalt:#1F4FFF;--vermillon:#FF4B2B}
+#intro .titre{color:var(--encre)}
+#intro .texte{color:var(--cobalt);font-weight:700}
+.carte .in{text-shadow:none}
+#outro-voile{background:linear-gradient(90deg,rgba(227,233,239,.97) 0%,rgba(227,233,239,.8) 55%,rgba(227,233,239,.2) 100%)}
+#outro .titre{color:var(--encre)}
+#outro .base{color:var(--cobalt);font-weight:700}
+#outro-bande{background:var(--encre)}
+#outro .sig{color:#fff}
+#intro .titre,#outro .titre{text-transform:none;letter-spacing:0}

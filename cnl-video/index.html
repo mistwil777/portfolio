@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="fr" data-composition-variables='[{"id":"projet","type":"string","label":"Nom du projet","default":"CNL SOURCING"},{"id":"baseline","type":"string","label":"Phrase de fin","default":"Moins d&#39;administratif, plus de terrain. cnlsourcing.com"},{"id":"signature","type":"string","label":"Signature","default":"Wilfried Leroulier · Ingénieur IA"}]'>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=1920, height=1080">
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
+<link rel="stylesheet" href="assets/brand.css">
+<link rel="stylesheet" href="assets/film.css">
+</head>
+<body>
+<!-- DURÉE : reprendre DURATION de assets/timing.js (généré par outils/voix.py) sur #root, #c3d et #mix -->
+<div id="root" data-composition-id="main" data-start="0" data-duration="86.56" data-width="1920" data-height="1080">
+ <canvas id="c3d" data-layout-allow-overflow class="clip" data-start="0" data-duration="86.56" data-track-index="0" width="1920" height="1080"></canvas>
+ <!-- Carte de fin commune aux vidéos : démarre ~0,2 s avant la dernière réplique -->
+ <div id="outro" class="clip carte" data-start="79.25" data-duration="7.31" data-track-index="1">
+  <div id="outro-voile"></div>
+  <div class="in"><h1 class="display titre" data-var-text="projet">CNL SOURCING</h1><p class="texte base" data-var-text="baseline">Moins d'administratif, plus de terrain. cnlsourcing.com</p></div>
+  <div id="outro-bande"><p class="display sig" data-var-text="signature">Wilfried Leroulier · Ingénieur IA</p></div>
+ </div>
+ <!-- Son : mix unique produit par outils/mix.py -->
+ <audio id="mix" class="clip" src="assets/audio/mix.wav" data-start="0" data-duration="86.56" data-track-index="4" data-volume="1"></audio>
+</div>
+<script type="module" src="assets/render.js"></script>
+<script src="assets/film.js"></script>
+</body>
+</html>

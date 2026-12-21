@@ -1,0 +1,10 @@
+/* Charte portfolio — partagée par les 7 vidéos */
+@font-face{font-family:"Big Shoulders Display";src:url("fonts/BigShouldersDisplay.ttf") format("truetype");font-weight:100 900}
+@font-face{font-family:"Work Sans";src:url("fonts/WorkSans.ttf") format("truetype");font-weight:100 900}
+@font-face{font-family:"Libre Caslon Text";src:url("fonts/LibreCaslonText.ttf") format("truetype");font-weight:400 700}
+:root{--graphite:#0E1013;--graphite-2:#15181C;--acier:#9DB8DC;--acier-clair:#9DB8DC;--blanc:#E6E8EB;--secondaire:#9AA1A9;--font-display:"Big Shoulders Display",sans-serif;--font-text:"Work Sans",sans-serif;--font-accent:"Libre Caslon Text",serif}
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:1920px;height:1080px;overflow:hidden;background:var(--graphite)}
+.display{font-family:var(--font-display);font-weight:800;line-height:.88;letter-spacing:.01em;text-transform:uppercase;color:var(--blanc)}
+.texte{font-family:var(--font-text);font-weight:500;color:var(--blanc)}
+.accent{font-family:var(--font-accent);font-style:normal;color:var(--acier-clair)}

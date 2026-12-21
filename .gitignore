@@ -1,0 +1,9 @@
+# Rendus et intermédiaires régénérables
+**/renders/
+**/.hyperframes/
+**/node_modules/
+**/snaps*/
+**/snapshots/
+**/*.wav
+.DS_Store
+Thumbs.db

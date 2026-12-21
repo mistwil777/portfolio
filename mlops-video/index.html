@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="fr" data-composition-variables='[{"id":"projet","type":"string","label":"Nom du projet","default":"MLOps"},{"id":"baseline","type":"string","label":"Phrase de fin","default":"L’IA sur mesure, sans rien céder sur la souveraineté."},{"id":"signature","type":"string","label":"Signature","default":"Wilfried Leroulier · Ingénieur IA"}]'>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=1920, height=1080">
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
+<link rel="stylesheet" href="assets/brand.css">
+<link rel="stylesheet" href="assets/film.css">
+<link rel="stylesheet" href="assets/mlops.css">
+</head>
+<body>
+<!-- DURÉE : reprendre DURATION de assets/timing.js (généré par outils/voix.py) sur #root, #c3d et #mix -->
+<div id="root" data-composition-id="main" data-start="0" data-duration="95.26" data-width="1920" data-height="1080">
+ <canvas id="c3d" data-layout-allow-overflow class="clip" data-start="0" data-duration="95.26" data-track-index="0" width="1920" height="1080"></canvas>
+ <div id="intro" class="clip carte" data-start="0.3" data-duration="3.6" data-track-index="2"><div class="in"><h1 class="display titre">MLOps</h1><p class="texte base">Une usine à modèles d'IA souverains</p></div></div>
+ <!-- Carte de fin commune aux vidéos : démarre ~0,2 s avant la dernière réplique -->
+ <div id="outro" class="clip carte" data-start="86.0" data-duration="9.26" data-track-index="1">
+  <div id="outro-voile"></div>
+  <div class="in"><h1 class="display titre" data-var-text="projet">MLOps</h1><p class="texte base" data-var-text="baseline">L'IA sur mesure, sans rien céder sur la souveraineté.</p></div>
+  <div id="outro-bande"><p class="display sig" data-var-text="signature">Wilfried Leroulier · Ingénieur IA</p></div>
+ </div>
+ <!-- Son : mix unique produit par outils/mix.py -->
+ <audio id="mix" class="clip" src="assets/audio/mix.wav" data-start="0" data-duration="95.26" data-track-index="4" data-volume="1"></audio>
+</div>
+<script type="module" src="assets/render.js"></script>
+<script src="assets/film.js"></script>
+</body>
+</html>

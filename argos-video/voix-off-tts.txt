@@ -1,0 +1,11 @@
+Chaque jour, des milliers d'articles. Impossible de tout lire, dangereux de rater l'essentiel.
+Argosse commence par un entretien : vos sujets, votre niveau, vos objectifs. Ou le cahier des charges de votre projet.
+Il trouve lui-même les sources, puis les surveille jour et nuit.
+Chaque article est trié et noté : pertinence, fiabilité de la source, utilité pour le projet. Le bruit est écarté avant d'atteindre l'IA.
+Les articles retenus deviennent des synthèses, qu'un juge vérifie : rien d'inventé, rien d'essentiel oublié.
+Tout rejoint une mémoire et un graphe de connaissances, qui se nettoient et se réorganisent chaque nuit.
+Votre veille suit votre progression : ce que vous maîtrisez déjà s'efface, ce qui vous fait avancer remonte.
+Une question ? Posez-la, même à voix haute. Si la réponse n'est pas encore dans la base, Argosse part chercher de nouvelles sources.
+En équipe, la veille s'organise autour du projet, avec un briefing commun.
+Et grâce à M.C.P., l'IA de votre éditeur de code interroge directement cette veille à jour, pendant que vous codez.
+Argosse. Une veille qui ne dort jamais.
