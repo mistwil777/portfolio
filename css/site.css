@@ -461,3 +461,4 @@ dialog.vdlg a{color:var(--hl)}
 .metro text.n{font-weight:600;font-size:15px;text-anchor:middle}
 .metro .lg text{font-weight:400;font-size:14px}
 @media (max-width:900px){.rt .schema{margin-bottom:14px}}
+nav .brand{text-decoration:none}nav .brand:hover{text-decoration:none;opacity:.8}

@@ -9,12 +9,13 @@ const world = new THREE.Group(); H.scene.add(world);
 const dust = particles(1800, { r0: 5, r1: 22, size: 40, gain: .6 }); H.scene.add(dust);
 
 // Carte du visage : canal rouge = lumière, alpha = détourage.
-// Portrait retenu : le sourire (?portrait=chemise pour l'autre version). head = ellipse de la tête sur la carte (px).
+// Portrait affiché : lunettes (?portrait=sourire ou ?portrait=chemise pour les autres versions). head = ellipse de la tête sur la carte (px).
 const PORTRAITS = {
   chemise: { src: 'assets/portrait/visage-chemise.png', head: [153, 134, 74, 119] },
-  sourire: { src: 'assets/portrait/visage-sourire.png', head: [144, 111, 64, 98] }
+  sourire: { src: 'assets/portrait/visage-sourire.png', head: [144, 111, 64, 98] },
+  lunettes: { src: 'assets/portrait/visage-lunettes.png', head: [128, 162, 102, 151] }
 };
-const PT = PORTRAITS[new URLSearchParams(location.search).get('portrait')] || PORTRAITS.sourire;
+const PT = PORTRAITS[new URLSearchParams(location.search).get('portrait')] || PORTRAITS.lunettes;
 const load = async (n = 3) => { const i = new Image(); i.src = PT.src + '?v=3' + (n < 3 ? '&r=' + n : ''); try { await i.decode(); return i; } catch (e) { if (!n) throw e; await new Promise(r => setTimeout(r, 400)); return load(n - 1); } };
 const img = await load();
 const cw = img.width, ch = img.height, cx = document.createElement('canvas').getContext('2d', { willReadFrequently: true });
@@ -69,7 +70,8 @@ const face = new THREE.Points(g, mat); world.add(face);
 
 // Souris : point d'impact sur le plan du visage
 const heroEl = document.querySelector('.hero'), ray = new THREE.Raycaster(), ptr = new THREE.Vector2(), plane = new THREE.Plane(new THREE.Vector3(0, 0, 1), -1.2), hit = new THREE.Vector3();
-let inside = false;
+let inside = false, moved = false;
+addEventListener('pointermove', () => { moved = true; }, { once: true, passive: true });
 heroEl.addEventListener('pointermove', e => { const r = heroEl.getBoundingClientRect(); ptr.set((e.clientX - r.left) / r.width * 2 - 1, -((e.clientY - r.top) / r.height) * 2 + 1); inside = true; });
 heroEl.addEventListener('pointerleave', () => { inside = false; });
 
@@ -81,7 +83,10 @@ run([H], t => {
   const sc = wide ? Math.min(vh * .92 / HEIGHT, vw * .4 / ow) : .6;
   const tx = wide ? vw / 2 - ow * sc / 2 - vw * .04 : 0, ty = wide ? -vh / 2 + HEIGHT * sc / 2 : -2.9;
   world.position.x += (tx - world.position.x) * .08; world.position.y = ty; world.scale.setScalar(sc);
-  world.rotation.y = mouse.sx * .45 + (still ? 0 : Math.sin(t * .25) * .06);
+  // De face quand la souris est sur le visage (ou n'a pas encore bougé) ; elle ne tourne que vers la gauche,
+  // car une rotation vers la droite écrase le portrait.
+  const fx = world.position.x / vw, d = moved ? Math.min(0, mouse.x - fx + .1) : 0;
+  world.rotation.y += (d * .5 - world.rotation.y) * .06;
   world.rotation.x = mouse.sy * .2;
   H.cam.lookAt(0, 0, 0);
   U.uTime.value = t; dust.tick(t);
