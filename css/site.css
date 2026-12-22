@@ -490,7 +490,11 @@ nav .brand{text-decoration:none}nav .brand:hover{text-decoration:none;opacity:.8
   .rt .schema{max-height:min(32vh,400px);margin-bottom:14px}
 }
 @media (min-width:901px) and (max-height:720px){
+  .rt .schema{display:none}
+  .rt .d{font-size:14px;line-height:1.5}
+}
+@media (min-width:901px) and (max-height:600px){
+  .rtexts{bottom:16px}
   .rt .d{font-size:13px;line-height:1.4}
-  .rt .h{font-size:18px}
-  .rt .schema{max-height:19vh;margin-bottom:10px}
+  .rt .h{font-size:17px;margin:2px 0 6px}
 }
