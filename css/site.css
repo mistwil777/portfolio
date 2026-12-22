@@ -483,3 +483,14 @@ nav .brand{text-decoration:none}nav .brand:hover{text-decoration:none;opacity:.8
 /* Accueil : le contenu peut dépasser la hauteur de l'écran (boutons toujours accessibles) */
 .hero{height:auto;min-height:100vh;min-height:100svh}
 .hero .in{height:auto;min-height:100vh;min-height:100svh;padding-top:96px;padding-bottom:56px;box-sizing:border-box}
+/* Réalisations sur écran PC peu haut : le contenu ne doit jamais passer sous l'en-tête */
+@media (min-width:901px) and (max-height:900px){
+  .rt .d{font-size:14px;line-height:1.5}
+  .rt .h{font-size:20px;margin:4px 0 8px}
+  .rt .schema{max-height:min(32vh,400px);margin-bottom:14px}
+}
+@media (min-width:901px) and (max-height:720px){
+  .rt .d{font-size:13px;line-height:1.4}
+  .rt .h{font-size:18px}
+  .rt .schema{max-height:19vh;margin-bottom:10px}
+}
