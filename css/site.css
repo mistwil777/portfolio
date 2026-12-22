@@ -480,3 +480,6 @@ nav .brand{text-decoration:none}nav .brand:hover{text-decoration:none;opacity:.8
 }
 .hero .pitch{max-width:44ch;font-size:19px;color:#e6e8eb;margin:16px 0 0;text-shadow:0 1px 16px #0e1013}
 @media (max-width:820px){nav div{display:flex}nav div a{display:none}nav div a[href="#contact"]{display:inline-block;padding:8px 16px;border:1px solid currentColor;border-radius:999px;font-size:14px}}
+/* Accueil : le contenu peut dépasser la hauteur de l'écran (boutons toujours accessibles) */
+.hero{height:auto;min-height:100vh;min-height:100svh}
+.hero .in{height:auto;min-height:100vh;min-height:100svh;padding-top:96px;padding-bottom:56px;box-sizing:border-box}
