@@ -1,0 +1,128 @@
+WEBVTT
+
+1
+00:00:04.000 --> 00:00:07.843
+Un besoin métier, c'est
+souvent un cahier des charges :
+
+2
+00:00:07.893 --> 00:00:10.321
+des PDF, des pages web, des images.
+
+3
+00:00:10.371 --> 00:00:12.374
+ATLAS commence par tout lire.
+
+4
+00:00:12.890 --> 00:00:14.556
+Il découpe le besoin en blocs,
+
+5
+00:00:14.606 --> 00:00:17.646
+sépare ce qui relève de l'IA de ce
+qui relève du code,
+
+6
+00:00:17.696 --> 00:00:19.992
+et vérifie qu'aucun bloc ne fait doublon.
+
+7
+00:00:20.520 --> 00:00:23.922
+Pour chaque bloc, il interroge sa mémoire.
+
+8
+00:00:23.972 --> 00:00:25.730
+Un agent existe déjà ?
+
+9
+00:00:25.780 --> 00:00:29.265
+Il le réutilise. Sinon,
+ATLAS le fabrique :
+
+10
+00:00:29.315 --> 00:00:32.470
+code, prompts, tests et contrat inclus.
+
+11
+00:00:32.990 --> 00:00:34.760
+Même rigueur pour les outils :
+
+12
+00:00:34.810 --> 00:00:38.764
+réutiliser le catalogue, recommander
+une bibliothèque open source,
+
+13
+00:00:38.814 --> 00:00:41.676
+ou générer l'outil, puis le
+ranger au catalogue.
+
+14
+00:00:42.190 --> 00:00:43.965
+Vient le contrôle qualité.
+
+15
+00:00:44.015 --> 00:00:45.508
+Un juge relit le code,
+
+16
+00:00:45.558 --> 00:00:49.228
+évalue l'agent sur des cas réels
+et le note sur cinq.
+
+17
+00:00:49.278 --> 00:00:54.140
+En dessous de quatre, ATLAS analyse la
+cause, régénère, et recommence.
+
+18
+00:00:54.660 --> 00:00:59.565
+Les agents validés sont ensuite testés
+ensemble, sur le pipeline complet.
+
+19
+00:00:59.615 --> 00:01:03.027
+Si la chaîne casse, ATLAS
+identifie l'agent fautif.
+
+20
+00:01:03.077 --> 00:01:05.674
+Tout est tracé dans un tableau de bord.
+
+21
+00:01:06.200 --> 00:01:09.447
+Chaque expérience validée
+enrichit une mémoire partagée,
+
+22
+00:01:09.497 --> 00:01:12.332
+recherche sémantique
+et graphe de connaissances :
+
+23
+00:01:12.382 --> 00:01:14.334
+à chaque projet, ATLAS s'améliore.
+
+24
+00:01:14.850 --> 00:01:19.754
+Le résultat : des agents indépendants,
+isolés, installables seuls ou en équipe.
+
+25
+00:01:19.804 --> 00:01:21.510
+Et une bibliothèque ouverte,
+
+26
+00:01:21.560 --> 00:01:24.520
+où chacun peut piocher
+pour ses propres projets.
+
+27
+00:01:25.040 --> 00:01:29.158
+ATLAS. Votre cahier des charges
+devient une équipe d'agents,
+
+28
+00:01:29.208 --> 00:01:30.894
+prête pour la production.
+

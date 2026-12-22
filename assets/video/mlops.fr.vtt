@@ -1,0 +1,113 @@
+WEBVTT
+
+1
+00:00:04.000 --> 00:00:07.621
+Certaines données ne doivent jamais
+quitter l'entreprise.
+
+2
+00:00:07.671 --> 00:00:10.454
+Pourtant, ces équipes
+veulent aussi leur IA.
+
+3
+00:00:11.450 --> 00:00:13.942
+MLOps est une usine à modèles souverains :
+
+4
+00:00:13.992 --> 00:00:18.360
+des petits modèles spécialisés, entraînés
+et servis entièrement en local.
+
+5
+00:00:19.360 --> 00:00:21.228
+Tout part du besoin du client.
+
+6
+00:00:21.278 --> 00:00:24.106
+L'usine propose les
+spécialistes à entraîner,
+
+7
+00:00:24.156 --> 00:00:28.454
+les sources de données fiables,
+et les réglages adaptés au matériel.
+
+8
+00:00:29.460 --> 00:00:31.771
+Code, PDF, documents scannés :
+
+9
+00:00:31.821 --> 00:00:35.626
+tout est ingéré, et le brut
+n'est jamais modifié.
+
+10
+00:00:36.620 --> 00:00:40.766
+Puis la donnée est passée au crible,
+le déterministe d'abord :
+
+11
+00:00:40.816 --> 00:00:42.594
+syntaxe, doublons, qualité.
+
+12
+00:00:42.644 --> 00:00:45.978
+L'IA n'intervient que là où elle
+apporte vraiment.
+
+13
+00:00:46.980 --> 00:00:50.922
+Chaque modèle est entraîné,
+tracé, comparé à une référence,
+
+14
+00:00:50.972 --> 00:00:55.930
+et mis à l'épreuve : hallucinations,
+fuites de données, injections, oubli.
+
+15
+00:00:56.930 --> 00:00:59.040
+Sous le seuil, il ne sort pas.
+
+16
+00:00:59.090 --> 00:01:02.496
+Au-dessus, il est livré dans un
+paquet autonome,
+
+17
+00:01:02.546 --> 00:01:04.728
+avec son rapport de conformité.
+
+18
+00:01:05.730 --> 00:01:10.384
+En production, un orchestrateur répond en
+appelant les bons spécialistes.
+
+19
+00:01:11.380 --> 00:01:14.159
+Et chaque retour du terrain
+enrichit la mémoire,
+
+20
+00:01:14.209 --> 00:01:16.634
+jusqu'à déclencher un nouvel entraînement.
+
+21
+00:01:17.640 --> 00:01:19.294
+Même pendant la fabrication,
+
+22
+00:01:19.344 --> 00:01:23.433
+chaque appel à une IA est filtré
+selon le niveau de confidentialité,
+
+23
+00:01:23.483 --> 00:01:25.198
+et tracé avant d'être envoyé.
+
+24
+00:01:26.200 --> 00:01:31.718
+MLOps. L'IA sur mesure, sans rien
+céder sur la souveraineté.
+
