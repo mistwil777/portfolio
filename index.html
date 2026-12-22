@@ -7,28 +7,19 @@
 <meta name="description" content="Ingénieur IA à Toulouse : audit, conseil et développement sur mesure pour PME et startups. Modèles souverains, coûts mesurés, évaluation systématique.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@800&family=Work+Sans:wght@400;600&family=Libre+Caslon+Text:ital@0;1&display=swap">
-<link rel="stylesheet" href="css/site.css?v=20">
+<link rel="stylesheet" href="css/site.css?v=21">
 <script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.175.0/build/three.module.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.175.0/examples/jsm/"}}</script>
 </head>
 <body>
-<nav><a class="brand" href="#" aria-label="Wilfried Leroulier, retour en haut de page"><strong>Wilfried Leroulier</strong></a><div><a href="#seq">Parcours</a><a href="#realisations">Réalisations</a><a href="#offre">Offre</a><a href="#contact">Contact</a></div></nav>
+<nav><a class="brand" href="#" aria-label="Wilfried Leroulier, retour en haut de page"><strong>Wilfried Leroulier</strong></a><div><a href="#realisations">Réalisations</a><a href="#offre">Offre</a><a href="#contact">Contact</a></div></nav>
 <main>
 <section class="hero">
   <canvas id="hero" role="img" aria-label="Portrait de Wilfried Leroulier dessiné en milliers de points de lumière, qui s'écartent au passage de la souris."></canvas>
   <div class="in">
     <h1>Une IA qui comprend votre métier.</h1>
     <p>Ingénieur IA basé à Toulouse, j'interviens sur place ou à distance auprès des PME et des startups qui veulent intégrer l'intelligence artificielle sans perdre la main sur leurs données ni sur leurs coûts.</p>
+    <p class="pitch">Fort d'une expérience professionnelle orientée terrain, j'ai été confronté à de nombreuses problématiques que je sais gérer aujourd'hui.</p>
     <div class="cta"><a class="btn" href="#contact">Parler de votre projet</a><a class="btn o" href="#realisations">Voir les réalisations</a></div>
-  </div>
-</section>
-<section class="seq2" id="seq" aria-labelledby="qui-t">
-  <div class="pin">
-    <canvas id="qui-c" aria-label="Le nom de chaque rôle est écrit en milliers de particules de lumière ; au défilement, elles se dispersent et recomposent le rôle suivant, pendant qu'une carte par rôle glisse le long d'un ruban blanc. À la fin, les particules se condensent dans le noyau de l'IA."></canvas>
-    <h2 class="t2" id="qui-t">Qui je suis</h2>
-    <div class="ruler" aria-hidden="true"><i id="qui-tick"></i></div>
-    <div class="count" id="qui-count" aria-hidden="true"></div>
-    <div class="rcards" id="qui-cards"></div>
-    <div class="scrollhint top">Faites défiler</div>
   </div>
 </section>
 <div class="prev" aria-hidden="true"></div>
@@ -76,11 +67,10 @@
 <dialog class="vdlg" id="vdlg" aria-label="Vidéo de présentation"><video controls playsinline preload="none"></video>
 <div class="vbar"><span>Musique : « Lifelike », Alexi Action, licence <a href="https://creativecommons.org/licenses/by/3.0/deed.fr" target="_blank" rel="noopener">CC BY 3.0</a></span><button type="button" class="xbtn" aria-label="Fermer la vidéo">×</button></div></dialog>
 <script type="module" src="js/nav.js?v=19"></script>
-<script type="module" src="js/hero.js?v=31"></script>
-<script type="module" src="js/qui.js?v=19"></script>
+<script type="module">if(innerWidth>820)import("./js/hero.js?v=31")</script>
 <script type="module" src="js/distingue.js?v=18"></script>
 <script type="module" src="js/realisations.js?v=24"></script>
-<script type="module" src="js/offre.js?v=18"></script>
+<script type="module" src="js/offre.js?v=19"></script>
 <script type="module" src="js/contact.js?v=20"></script>
 </body>
 </html>

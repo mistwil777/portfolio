@@ -32,7 +32,7 @@ pnls.forEach((p, i) => {
   p.addEventListener('pointermove', e => { if (i !== open) return; const r = p.getBoundingClientRect(); mx = (e.clientX - r.left) / r.width; views[i].pointer(mx * 2 - 1, (e.clientY - r.top) / r.height * 2 - 1); tilt(); });
 });
 // la forme occupe toute la hauteur laissée libre au-dessus du texte
-const measure = () => pnls.forEach(p => { const c = p.querySelector('.card'); p.style.setProperty('--ch', c.offsetHeight + 44 + 'px'); p.style.setProperty('--mh', 78 + 230 + 16 + c.offsetHeight + 24 + 'px'); });
+const measure = () => pnls.forEach(p => { const c = p.querySelector('.card'); p.style.setProperty('--ch', c.offsetHeight + 44 + 'px'); p.style.setProperty('--mh', (innerWidth <= 820 ? 104 : 78) + 230 + 16 + c.offsetHeight + 24 + 'px'); });
 const ro = new ResizeObserver(measure); pnls.forEach(p => ro.observe(p.querySelector('.card'))); document.fonts.ready.then(measure);
 setOpen(0);
 run(views.map(v => v.S), t => {
