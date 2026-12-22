@@ -494,3 +494,7 @@ nav .brand{text-decoration:none}nav .brand:hover{text-decoration:none;opacity:.8
   .rt .h{font-size:18px;margin:2px 0 6px}
   .rt .schema{max-height:27vh;margin-bottom:8px}
 }
+/* Accessibilité : lien d'évitement, mouvement réduit */
+.skip{position:fixed;left:12px;top:-60px;z-index:100;padding:10px 16px;border-radius:8px;background:#fff;color:#101215;font:600 15px var(--f2);transition:top .15s}
+.skip:focus{top:12px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}}
